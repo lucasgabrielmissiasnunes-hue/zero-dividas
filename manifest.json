@@ -1,1 +1,19 @@
-{"name":"ZERO DÍVIDAS – Controle Financeiro","short_name":"ZERO DÍVIDAS","start_url":"./index.html","display":"standalone","background_color":"#101113","theme_color":"#101113","description":"Organize suas dívidas e acompanhe sua jornada para a liberdade financeira.","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
+{
+  "name": "ZERO DÍVIDAS",
+  "short_name": "Zero Dívidas",
+  "description": "Cada pagamento é um passo para sua liberdade.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "./icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
